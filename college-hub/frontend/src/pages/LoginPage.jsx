@@ -43,9 +43,10 @@ export default function LoginPage() {
             <p className="text-sm text-slate-500">Sign in to your account</p>
           </div>
           <div className="grid grid-cols-2 gap-2 mb-5">
-           <button>
+           <button
               className="text-xs px-3 py-2 rounded-xl bg-purple-50 border border-purple-200 text-purple-700 font-medium hover:bg-purple-100 flex items-center justify-center gap-1">
-              <Shield className="w-3 h-3"/>Demo Admin
+             <Shield className="w-3 h-3" />
+               Demo Admin
             </button>
             <button onClick={() => setForm({ email:'student@test.com', password:'Test@123' })}
               className="text-xs px-3 py-2 rounded-xl bg-blue-50 border border-blue-200 text-blue-700 font-medium hover:bg-blue-100">
